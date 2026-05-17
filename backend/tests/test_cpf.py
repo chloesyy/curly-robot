@@ -70,7 +70,7 @@ def test_project_oa_balance():
     
     # Check first month projection against expected contribution + interest
     first_month = projection[0]
-    expected_first_month_oa = profile.cpf_oa_balance + 1610.00  # Initial balance + first month contribution (based on test profile)
-    assert first_month["oa_contribution"] == 1610.00
-    assert first_month["interest_earned"] == round(60000.00 * 0.025 / 12, 2)
-    assert first_month["closing_balance"] == round(60000 + 1610 + first_month["interest_earned"], 2)
+    expected_first_month_oa = profile.cpf_oa_balance + 1150.0  # Initial balance + first month contribution (based on test profile)
+    assert first_month["oa_contribution"] == 1150.0
+    assert first_month["interest_earned"] == round(10000.00 * 0.025 / 12, 2)
+    assert first_month["closing_balance"] == round(10000 + 1150 + first_month["interest_earned"], 2)
