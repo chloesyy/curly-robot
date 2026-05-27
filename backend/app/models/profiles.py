@@ -96,7 +96,7 @@ class PropertyScenario(BaseModel):
     expected_completion_year: int = Field(ge=2024, le=2040)
     loan_type: LoanType
     loan_tenure_years: int = Field(ge=5, le=30)
-    interest_rate_pct: float = Field(ge=0.0, le=0.0, default=2.6)
+    interest_rate_pct: float = Field(ge=0.0, le=10.0, default=2.6)
 
     # -- Derived helpers --
     
